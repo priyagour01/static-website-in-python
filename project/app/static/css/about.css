@@ -1,0 +1,260 @@
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+/* ABOUT HEADER */
+.about {
+  text-align: center;
+  padding: 50px 20px 20px;
+  background: #f9f9f9;
+}
+.about h1 {
+  font-size: 2.5rem;
+  color: #222;
+}
+
+/* ICONS SECTION */
+.fa-solid ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 20px;
+  gap: 20px;
+  font-size: 24px;
+}
+.fa-solid ul li {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.fa-solid ul li:hover {
+  transform: scale(1.2);
+  color: #d63384;
+}
+
+/* STORY SECTION */
+.Story {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+}
+.Story img.button {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+.peta {
+  max-width: 600px;
+}
+.peta h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+.peta h1 {
+  font-size: 2.5rem;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+.peta p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* PHILOSOPHY */
+.pholosophy1 {
+  text-align: center;
+  font-size: 2.2rem;
+  padding: 40px 20px 10px;
+  color: #222;
+}
+.pholosophy2 {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+  text-align: center;
+}
+.pholosophy2 p {
+  max-width: 500px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* RICH HISTORY */
+.Rich_History {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+.philosophy_img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+.Rich_History h1 {
+  font-size: 2rem;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+.Rich_History p {
+  max-width: 600px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* REVIEWS */
+.reviews-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+.reviews-section h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 30px;
+}
+.review-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.review-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.review-card:hover {
+  transform: translateY(-5px);
+}
+.review-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+.review-card h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+.review-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* FOOTER */
+.footer {
+  background: #eaf3f9;
+  padding: 40px 20px;
+  color: #333;
+}
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+.footer-section {
+  flex: 1 1 220px;
+}
+.footer-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-section ul li {
+  margin-bottom: 5px;
+}
+.footer-section a {
+  text-decoration: none;
+  color: #333;
+}
+.footer-section a:hover {
+  color: #d63384;
+}
+.footer-section .font_brands ul {
+  display: flex;
+  gap: 15px;
+  font-size: 24px;
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+@media (max-width: 992px) {
+  .about h1 {
+    font-size: 2rem;
+  }
+  .peta h1 {
+    font-size: 2rem;
+  }
+  .peta h2 {
+    font-size: 1.6rem;
+  }
+  .philosophy_img {
+    width: 300px;
+  }
+}
+@media (max-width: 768px) {
+  .Story, .Rich_History {
+    flex-direction: column;
+    text-align: center;
+  }
+  .pholosophy2 {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 480px) {
+  .about h1, .pholosophy1 {
+    font-size: 1.6rem;
+  }
+  .peta h1, .Rich_History h1 {
+    font-size: 1.5rem;
+  }
+  .peta p, .Rich_History p, .pholosophy2 p {
+    font-size: 0.9rem;
+  }
+  .review-card {
+    max-width: 90%;
+  }
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

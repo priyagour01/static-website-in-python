@@ -1,0 +1,133 @@
+{% extends "home.html" %}
+{% load static %}
+
+{% block css %} 
+<link rel="stylesheet" href="{% static 'css/shop.css' %}">
+
+{% endblock %}
+
+{% block content %}
+
+<div class="shop_list">
+<h1>Shop List</h1>
+</div>
+<div class="fa-solid">
+<ul>
+    <li><i class="fa-solid fa-magnifying-glass"></i></li>
+    <li><i class="fa-solid fa-cart-shopping"></i></li>
+    <li><i class="fa-regular fa-heart"></i></li>
+</ul>
+</div>
+
+<div class="container">
+<!-- Sidebar Filters -->
+<aside class="sidebar">
+    <h1>Categories</h1>
+    <ul>
+        <li>Occasion</li>
+        <li>Seasonal</li>
+        <li>Arrangement</li>
+        <li>Flower Type</li>
+        <li>By Color</li>
+       <h3>By Color</h3>
+<ul class="color-list">
+  <li><span class="color-box black"></span> Black</li>
+  <li><span class="color-box grey"></span> Grey</li>
+  <li><span class="color-box brown"></span> Brown</li>
+  <li><span class="color-box red"></span> Red</li>
+  <li><span class="color-box blue"></span> Blue</li>
+
+  <li><span class="color-box yellow"></span> Yellow</li>
+</ul>   
+    <li>Availability</li>
+    <ul class="sub-list">
+        <li>In Stock</li>
+        <li>Out of Stock</li>
+    </ul>
+    </ul>
+    </aside>
+
+<!-- Main Product Section -->
+<main class="product-list" >
+
+
+<!-- Product Cards -->
+    <div class="product-card">
+        <img src="{% static 'image/p-1.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-2.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-3.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-4.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-5.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-6.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-7.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-8.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+    <div class="product-card">
+        <img src="{% static 'image/p-2.png' %}" alt="" srcset="">
+        <h3>Red Bouquet</h3>
+        <p>I was blown away by the beauty and freshness of the flowers.</p>
+        <span>$50</span>
+    </div>
+
+<!-- Pagination -->
+    <div class="pagination">
+        <a href="#">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+    </div>
+
+</main>
+</div>
+
+
+
+
+
+
+{% endblock %}

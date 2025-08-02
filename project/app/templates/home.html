@@ -1,0 +1,299 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <!-- Bootstrap CSS -->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet"> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
+{% block css %} <link rel="stylesheet" href="{% static 'css/style.css' %}">{% endblock %}
+{% block js %} <link rel="stylesheet" href="script.js">{% endblock %}    
+   <!-- <title>Hello, world!</title> -->
+    
+  </head>
+    <!-- <h1>Hello, world!</h1> -->
+ <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="{% url 'home' %}">PETALUXE</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'home' %}">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'about' %}">About</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdownMenuLink" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            Menu
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+            <li><a class="dropdown-item" href="{% url 'shop' %}">Shop</a></li>
+            <li><a class="dropdown-item" href="{% url 'product' %}">Product Details</a></li>
+            <li><a class="dropdown-item" href="{% url 'cart' %}">Cart</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'register' %}">Registration</a>
+        </li>
+
+        {% comment %} <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'login' %}">Login</a>
+        </li> {% endcomment %}
+
+        {% comment %} <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url 'logout' %}">Logout</a>
+        </li>  {% endcomment %}
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+{% block content  %}
+<div class="container">
+<img src="{% static 'image/img1.png' %}" alt="" srcset="" data-aos="fade-left" data-aos-delay="600">
+
+<div class="fresh" >
+<h1 class="one">Fresh Blooms to <br> Brighten Your Day</h1>
+<p class="pera">Welcome to our floral wonderland, where beauty blossoms and stories unfold. Our curated <br> collection of exquisite blooms.</p>
+<button class="btn1">Purchase Now</button>
+</div>
+</div> 
+
+<div class="flowers" data-aos="fade-up">
+<div class="sort1">
+          <img src="{% static 'image/rose1.png' %}" alt="sort flowers" srcset="">
+          <div class="rose">
+          <h3>Rose Varieties</h3>
+          <button class="btn">Shop Now > </button>
+          </div>       
+      </div>
+
+<div class="sort2">
+          <div class="rose">
+          <h3>Rose Varieties</h3>
+          <button class="btn">Shop Now > </button>
+          </div>       
+          <img src="{% static 'image/rose2.png' %}" alt="sort flowers" srcset="">
+      </div>
+
+<div class="sort3">
+          <div class="rose">
+          <h3>Rose Varieties</h3>
+          <button class="btn">Shop Now > </button>
+          </div>       
+          <img src="{% static 'image/rose3.png' %}" alt="sort flowers" />
+      </div>
+</div>
+
+<div class="Story">
+<img class="button" src="{% static 'image/about-1.png' %}" alt="" srcset="" class="imgflowers">  
+<div class="since1998">
+<p class="Since">Since <br> 1998 </p>  
+<div class="peta">
+<h2 class="storyour1">Our Story</h2>
+<h1>Petalux Flowers</h1>
+<p>Welcome to our floral wonderland, where beauty <br> blossoms and stories unfold. Our curated collection of <br> exquisite blooms captures emotions and creates lasting <br> memories. From romantic roses to delicate lilies.</p>
+</div>
+
+</div>
+</div>
+
+<div>
+<h1 class="red_heading">Spring Arrivals</h1>
+</div>
+<div class="red_bouquet">
+<div  data-aos="zoom-in" data-aos-delay="200">
+<img src="{% static 'image/p-1.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="200" >
+<img src="{% static 'image/p-2.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="200">
+<img src="{% static 'image/p-3.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="200">
+<img src="{% static 'image/p-4.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+</div>
+
+<div class="red_bouquet" data-aos="zoom-in" data-aos-delay="200">
+<div>
+<img src="{% static 'image/p-5.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="200">
+<img src="{% static 'image/p-6.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="200" >
+<img src="{% static 'image/p-7.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="200">
+<img src="{% static 'image/p-8.png' %}" alt="" srcset="">
+<h2>Red Bouquet</h2>
+<p>I was blown away by the beauty and <br> freshness of the flowers.</p>
+<h1>$50</h1>
+</div>
+</div>
+
+<div class="hero">
+    <!-- Optional floral images -->
+    <!-- <img src="{% static 'image/banner-object-2.png' %}" alt="flowers" class="flower-left"> -->
+    <!-- <img src="{% static 'image/banner-object-1.png' %}" alt="flowers" class="flower-right"> -->
+
+ <h2 style="margin-left: 40%;">Discounted Floral Bliss</h2>  
+ <p style="margin-left: 40%;">Spring Season Sale</p>
+ <h1 style="margin-left: 30%;">Save Big with 30% Off</h1>  
+ <button class="button" style="margin-left: 40%;">Shop Now</button>
+  <!-- <img src="{% static 'image/banner-object-1.png' %}" alt="flowers" class="flower-right" style="margin-top: 18%;"> -->
+  </div>
+
+
+<section class="blog-section">
+    <h2>Related Blogs</h2>
+    <div class="blog-container"> 
+      <div class="blog-card">
+       <img class="bg_img" src="{% static 'image/b1.jpg' %}" alt="" srcset="">  
+        <p class="blog-date">12 June, 2024</p>
+        <h3 class="blog-title">A Guide to Growing Your Own Indoor Garden</h3>
+        <p class="blog-desc">Lorem ipsum dolor sit amet consectetur. Mauris amet ultrices aliquet arcu...</p>
+        <a href="#" class="read-more">Read More</a>
+      </div>
+      
+      <div class="blog-card">
+        <img class="bg_img"  src="{% static 'image/b2.jpg' %}" alt="" srcset=""> 
+        <p class="blog-date">12 June, 2024</p>
+        <h3 class="blog-title">Exploring the Symbolism of Different Flowers</h3>
+        <p class="blog-desc">Lorem ipsum dolor sit amet consectetur. Mauris amet ultrices aliquet arcu...</p>
+        <a href="#" class="read-more">Read More</a>
+      </div>
+      
+      <div class="blog-card">
+        <img class="bg_img"  src="{% static 'image/b3.jpg' %}" alt="" srcset=""> 
+        <p class="blog-date">12 June, 2024</p>
+        <h3 class="blog-title">A Guide to Growing Your Own Indoor Garden</h3>
+        <p class="blog-desc">Lorem ipsum dolor sit amet consectetur. Mauris amet ultrices aliquet arcu...</p>
+        <a href="#" class="read-more">Read More</a>
+      </div>
+
+    </div>
+</section>  
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Welcome Message -->
+    <div class="footer-section">
+      <h3>PETALUXE</h3>
+      <p>Welcome to our flower shop, where beauty blossoms. We specialize in crafting stunning floral arrangements for every occasion.</p>
+      <div class="font_brands">
+      <ul>
+        <li><i class="fa-brands fa-facebook-f"></i></li>
+        <li><i class="fa-brands fa-x-twitter"></i></li>
+        <li><i class="fa-brands fa-snapchat"></i></li>
+        <li><i class="fa-brands fa-instagram"></i></li>
+      </ul>
+      </div>
+    </div>
+    
+
+<!-- Essential Links -->
+  <div class="footer-section">
+      <h3>Essential Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Cart</a></li>
+      </ul>
+    </div>
+
+<!-- Categories -->
+  <div class="footer-section">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Roses</a></li>
+        <li><a href="#">Seasonal Blooms</a></li>
+        <li><a href="#">Exotic Flowers</a></li>
+        <li><a href="#">Mixed Bouquets</a></li>
+        </ul>
+    </div>
+
+<!-- Contact Info -->
+  <div class="footer-section">
+      <h3>Contact Info</h3>
+      <p>📞 +1 233 898 0897</p>
+      <p>✉️ email@example.com</p>
+      <p>🏠 123 Main Street, USA.</p>
+  </div>
+  </div>
+<!-- Copyright -->
+    <div class="footer-bottom">
+      <p>©2024 All rights are reserved by <strong>Petalux</strong></p>
+    </div>
+</footer>
+
+{% endblock  %}
+    <!-- Optional JavaScript; choose one of the two! -->
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<!-- <script src="{% static 'js/myscript.js' %}"></script> -->
+
+    <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    -->
+<script src="{% static 'js/script.js' %}"></script>
+  </body>
+</html>

@@ -1,0 +1,109 @@
+{% extends "home.html" %}
+{% load static %}
+
+{% block css %} 
+<link rel="stylesheet" href="{% static 'css/cart.css' %}">
+ 
+{% endblock %}
+
+{% block content %}
+
+<div class="shop_list">
+<h1>Your Cart</h1>
+</div>
+<div class="cart-container">
+  <div class="cart-items">
+    <h2>Cart Summary</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Name</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Repeat this row for each item -->
+        <tr>
+          <td>
+            <div class="product-info">
+              <img src="{% static 'image/c-1.png' %}" alt="Rose" class="crtimg2">
+            </div>
+          </td>
+          <td>Rose</td>
+          <td>$318.00</td>
+          <td>
+            <div class="quantity-controls">
+              <button class="quantity-btn">−</button>
+              <span class="quantity-value">0</span>
+              <button class="quantity-btn">+</button>
+            </div>
+          </td>
+          <td class="subtotal">$0.00</td>
+        </tr>
+        <tr>
+          <td>
+            <div class="product-info">
+              <img src="{% static 'image/c-2.png' %}" alt="Rose" class="crtimg2">
+            </div>
+          </td>
+          <td>Rose</td>
+          <td>$318.00</td>
+          <td>
+            <div class="quantity-controls">
+              <button class="quantity-btn">−</button>
+              <span class="quantity-value">0</span>
+              <button class="quantity-btn">+</button>
+            </div>
+          </td>
+          <td class="subtotal">$0.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button class="btn-back">Back To Shopping</button>
+  </div>
+
+  <div class="cart-summary">
+    <h2>Cart Detail</h2>
+
+    <div class="summary-row">
+      <span>Items Total</span>
+      <span>$368.00</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Shipping Fee</span>
+      <span>$05.00</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Tax</span>
+      <span>$02.90</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Discount</span>
+      <span>-$20.00</span>
+    </div>
+
+    <div class="summary-row total">
+      <span>Grand Total</span>
+      <span>$355.90</span>
+    </div>
+
+    <a href="#" class="checkout-btn">Proceed To Checkout</a>
+  </div>
+</div>
+
+
+ <!-- </div> -->
+
+
+
+
+
+<script src="{% static 'app/js/script.js' %}"></script>
+{% endblock %} 

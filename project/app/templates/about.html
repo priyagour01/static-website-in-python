@@ -1,0 +1,136 @@
+{% extends "home.html" %}
+{% load static %}
+
+{% block css %} 
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+{% endblock %}
+
+
+{% block content %}
+
+<div class="about">
+<h1>About Us</h1>
+</div>
+<div class="fa-solid">
+<ul>
+    <li><i class="fa-solid fa-magnifying-glass"></i></li>
+    <li><i class="fa-solid fa-cart-shopping"></i></li>
+    <li><i class="fa-regular fa-heart"></i></li>
+</ul>
+</div>
+
+<div class="Story">
+<img class="button" src="{% static 'image/about-1.png' %}" alt="" srcset="" class="imgflowers">  
+<!-- <div class="since1998">
+<p class="Since">Since <br> 1998 </p>   -->
+<div class="peta">
+<h2 class="storyour1">Our Story</h2>
+<h1>Petalux Flowers</h1>
+<p>Welcome to Petalux, your sanctuary of floral wonder and enchantment. At Petalux, we believe in the transformative power of flowers to brighten lives and create moments of pure joy. Immerse yourself in our captivating world, a journey through the exquisite beauty of blooms.<br> <br> 
+From handcrafted arrangements to bespoke bouquets, our passion for flowers is evident in every petal. Join us as we celebrate the timeless allure of nature's masterpieces. Welcome to Petalux, where dreams are woven with petals.</p>
+</div>
+</div>
+<!-- </div> -->
+
+<div>
+<h1 class="pholosophy1">Our Philosophy</h1>
+<div class="pholosophy2">
+    <p>
+    At Petalux, our philosophy is rooted in nurturing and honoring nature's <br> elegance. We believe that each flower holds a unique story, an expression <br> of beauty waiting to be discovered. Our dedicated team of floral artisans is <br> committed to preserving the natural grace of every bloom we touch. From <br> sourcing the finest flowers to crafting exquisite arrangements, we prioritize <br> sustainability and responsible practices at every step.
+    </p>
+    <p class="philosophy3">
+        At Petalux, our philosophy is rooted in nurturing and honoring nature's <br> elegance. We believe that each flower holds a unique story, an expression <br> of beauty waiting to be discovered. Our dedicated team of floral artisans is <br> committed to preserving the natural grace of every bloom we touch. From <br> sourcing the finest flowers to crafting exquisite arrangements, we prioritize <br> sustainability and responsible practices at every step.
+    </p>
+</div>
+</div>
+
+<div class="Rich_History">
+<div>
+    <img class="philosophy_img" src="{% static 'image/philosphy1.png' %}" alt="" srcset="">
+</div>
+<div>
+    <h1>Our Rich History</h1>
+    <p>For decades, Petalux has been at the forefront of delivering floral <br> excellence. Our rich history dates back to [year], when our founder, <br> [founder's name], embarked on a journey to share the beauty of flowers <br> with the world. What started as a small flower shop has blossomed into a <br> renowned destination for exquisite floral creations. <br> <br>
+Throughout the years, Petalux has nurtured a legacy of craftsmanship, <br> innovation, and unwavering dedication to quality. Our talented team of <br> floral designers combines traditional techniques with contemporary flair, <br> pushing the boundaries of artistic expression. With a commitment to <br> impeccable service and attention to detail, we have become the trusted <br> choice for discerning customers seeking timeless elegance. <br> <br>
+Today, Petalux stands as a symbol of excellence in the floral industry. Our <br> passion for flowers continues to inspire us, and we take pride in curating an <br> exceptional collection that captures the essence of nature's allure. Join us <br> as we celebrate our rich history and look forward to a future.</p>
+</div>
+</div>
+
+<section class="reviews-section">
+    <h2>Client’s Reviews</h2>
+    <div class="review-cards">
+      <div class="review-card">
+        <img src="{% static 'image/user-1.jpg' %}" alt="" srcset="">
+        <h3>Isabella Anderson</h3>
+        <p>I recently ordered a bouquet for my anniversary, & I couldn't be happier with the result. The flowers were absolutely breathtaking.</p>
+      </div>
+      <div class="review-card">
+        <img src="{% static 'image/user-2.jpg' %}" alt="" srcset="">
+        <h3>Sophia Miller</h3>
+        <p>I was blown away by the beauty and freshness of the flowers I received from this flower shop. The arrangement was stunning and exactly what I wanted.</p>
+      </div>
+      <div class="review-card">
+        <img src="{% static 'image/user-3.jpg' %}" alt="" srcset="">
+        <h3>Pamella Williamson</h3>
+        <p>I have been a loyal customer of this flower shop for years, and they never disappoint. I always receive compliments when I send their flowers.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Welcome Message -->
+    <div class="footer-section">
+      <h3>PETALUXE</h3>
+      <p>Welcome to our flower shop, where beauty blossoms. We specialize in crafting stunning floral arrangements for every occasion.</p>
+      <div class="font_brands">
+      <ul>
+        <li><i class="fa-brands fa-facebook-f"></i></li>
+        <li><i class="fa-brands fa-x-twitter"></i></li>
+        <li><i class="fa-brands fa-snapchat"></i></li>
+        <li><i class="fa-brands fa-instagram"></i></li>
+      </ul>
+      </div>
+    </div>
+    
+
+<!-- Essential Links -->
+  <div class="footer-section">
+      <h3>Essential Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Cart</a></li>
+      </ul>
+    </div>
+
+<!-- Categories -->
+  <div class="footer-section">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Roses</a></li>
+        <li><a href="#">Seasonal Blooms</a></li>
+        <li><a href="#">Exotic Flowers</a></li>
+        <li><a href="#">Mixed Bouquets</a></li>
+        </ul>
+    </div>
+
+<!-- Contact Info -->
+  <div class="footer-section">
+      <h3>Contact Info</h3>
+      <p>📞 +1 233 898 0897</p>
+      <p>✉️ email@example.com</p>
+      <p>🏠 123 Main Street, USA.</p>
+  </div>
+  </div>
+<!-- Copyright -->
+    <div class="footer-bottom">
+      <p>©2024 All rights are reserved by <strong>Petalux</strong></p>
+    </div>
+</footer>
+
+{% endblock %}
+ 
